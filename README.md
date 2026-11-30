@@ -14,8 +14,8 @@ I like building systems end to end — from a microcontroller talking on a CAN b
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**AISafe — Event-Driven**](https://github.com/Ruben-999/aisafe-event-driven) | The same system rebuilt as event-driven: CQRS, a 3-node RabbitMQ cluster, transactional outbox/inbox, Event Sourcing, a choreographed Saga and distributed tracing | Java · Spring Boot · RabbitMQ · MongoDB · Redis · OpenTelemetry |
 | [**AISafe — Sync Microservices**](https://github.com/Ruben-999/aisafe-sync-microservices) | A flight-management monolith split into 6 replicated REST microservices: data partitioning, replication with anti-entropy, a Saga, circuit breakers and mTLS | Java · Spring Boot · PostgreSQL · Docker |
+| [**AISafe — Event-Driven**](https://github.com/Ruben-999/aisafe-event-driven) | The same system rebuilt as event-driven: CQRS, a 3-node RabbitMQ cluster, transactional outbox/inbox, Event Sourcing, a choreographed Saga and distributed tracing | Java · Spring Boot · RabbitMQ · MongoDB · Redis · OpenTelemetry |
 | **Edge-to-Cloud IoT** | Virtualized lab (Proxmox, K3s) with an IPv6 VLAN network behind OPNsense, MQTT over TLS and a store-and-forward bridge to Azure IoT Hub | Kubernetes · Proxmox · OPNsense · Python · Azure |
 | [**Smart Station**](https://github.com/Ruben-999/smart-station) | Interrupt-driven firmware on an Infineon XMC4200: ToF proximity radar and hand-controlled game, I²C sensors, Bluetooth commands, telemetry on a CAN bus (DBC) | C · CAN · I²C · Embedded |
 | [**PingMe**](https://github.com/Ruben-999/PingMe) | Mobile app for reminders, lists and categories with time-based and geolocation-triggered notifications | React Native · TypeScript · Expo · Supabase |
